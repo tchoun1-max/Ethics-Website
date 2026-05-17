@@ -1,0 +1,196 @@
+.interactive-page {
+	background: #050505;
+	color: #fff;
+	min-width: 0;
+}
+
+.interactive-page #header {
+	background: #fff;
+	width: 100%;
+}
+
+.interactive-shell {
+	padding: 24px 20px 56px;
+}
+
+.back-link {
+	color: #f0c808;
+	display: inline-block;
+	font-family: "Arial Black", Gadget, sans-serif;
+	margin: 0 0 22px;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+
+.container {
+	margin: 0 auto;
+	max-width: 1120px;
+	text-align: center;
+}
+
+.container h1 {
+	color: #fff;
+	font-family: poller_oneregular, "Arial Black", sans-serif;
+	font-size: 42px;
+	font-weight: normal;
+	margin: 0 0 10px;
+	text-transform: uppercase;
+}
+
+.subtitle {
+	color: #cfcfcf;
+	font-size: 17px;
+	margin: 0 0 22px;
+}
+
+video {
+	background: #000;
+	border: 2px solid rgba(255, 255, 255, 0.18);
+	border-radius: 8px;
+	box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+	max-width: 1100px;
+	width: 90vw;
+}
+
+.overlay {
+	align-items: center;
+	background: rgba(0, 0, 0, 0.82);
+	display: flex;
+	height: 100%;
+	justify-content: center;
+	left: 0;
+	position: fixed;
+	top: 0;
+	width: 100%;
+	z-index: 10;
+}
+
+.hidden {
+	display: none !important;
+}
+
+.question-box {
+	background: #111;
+	border: 2px solid #f0c808;
+	border-radius: 8px;
+	max-width: 520px;
+	padding: 30px;
+	width: calc(100% - 48px);
+}
+
+.question-box h2 {
+	font-family: "Arial Black", Gadget, sans-serif;
+	margin: 0 0 12px;
+	text-transform: uppercase;
+}
+
+.question-box p {
+	color: #e8e8e8;
+	margin-bottom: 18px;
+}
+
+.question-box button {
+	background: #222;
+	border: 1px solid rgba(255, 255, 255, 0.16);
+	border-radius: 8px;
+	color: white;
+	cursor: pointer;
+	display: block;
+	font-size: 15px;
+	margin-top: 10px;
+	padding: 13px;
+	text-align: left;
+	transition: 0.2s;
+	width: 100%;
+}
+
+.question-box button:hover {
+	background: #f0c808;
+	color: #111;
+}
+
+.context-box {
+	background: rgba(255, 255, 255, 0.08);
+	border-left: 5px solid #f0c808;
+	border-radius: 8px;
+	color: #e8e8e8;
+	margin: 25px auto;
+	max-width: 900px;
+	padding: 22px;
+	text-align: left;
+}
+
+.context-box h3 {
+	color: #fff;
+	font-family: "Arial Black", Gadget, sans-serif;
+	margin-top: 0;
+	text-transform: uppercase;
+}
+
+.context-box p {
+	color: #e8e8e8;
+}
+
+.clip-actions {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	justify-content: center;
+	margin: 20px auto 40px;
+}
+
+.clip-actions button {
+	background: #f0c808;
+	border: 0;
+	border-radius: 8px;
+	color: #111;
+	cursor: pointer;
+	font-family: "Arial Black", Gadget, sans-serif;
+	font-size: 15px;
+	padding: 14px 22px;
+	text-transform: uppercase;
+	transition: 0.2s;
+}
+
+.clip-actions button:hover {
+	background: #fff;
+}
+
+.clip-actions button:disabled {
+	background: #444;
+	color: #9f9f9f;
+	cursor: not-allowed;
+}
+
+.clip-actions button:disabled:hover {
+	background: #444;
+}
+
+@media screen and (max-width: 568px) {
+	.interactive-shell {
+		padding: 18px 14px 36px;
+	}
+
+	.container h1 {
+		font-size: 28px;
+	}
+
+	video {
+		width: 100%;
+	}
+
+	.question-box {
+		padding: 22px;
+	}
+
+	.clip-actions {
+		align-items: stretch;
+		flex-direction: column;
+	}
+}
+
+/* spacing between context and ethics connection */
+.context-box p + p {
+    margin-top: 1rem;
+}
