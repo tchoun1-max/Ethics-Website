@@ -19,7 +19,7 @@ const clips = [
 			{ key: "C", label: "Retaliate against opponent" },
 			{ key: "D", label: "Both B and C" }
 		],
-		correctAnswer: "D",
+		correctAnswer: "D. Both B and C (Confront the referee and Retaliate against opponent)",
 		context: "Wilfried Zaha loses his composure. He retaliates against opponents before confronting the referee, showing how emotional pressure can complicate judgment in a live sports moment.",
 		ethicsConnection: "This connects back to AI sports ethics because systems and people both need context. A single statistic or moment does not always explain the full decision."
 	},
@@ -29,10 +29,10 @@ const clips = [
 		question: "You are the referee and you see one of the star players in the league being gaurded tightly. What do you do?",
 		choices: [
 			{ key: "A", label: "Let the game go on, the player is being gaurded tightly but there's no foul." },
-			{ key: "B", label: "Call the foul, the player looks like he is being hindered illegaly." },
+			{ key: "B", label: "Call the foul, the player looks like he is being illegaly hindered." },
 			{ key: "C", label: "Call an offensive foul" },
 		],
-		correctAnswer: "A",
+		correctAnswer: "B. Call the foul, the player looks like he is being illegaly hindered.",
 		context: "Shai Gilgeous-Alexander appears to flop and gets the easy call, putting himself and his team at an advantage.",
 		ethicsConnection: "As the 2024-25 MVP and the face of both his franchise and the NBA, referees may feel inclined to give SGA favorable calls to protect their own reputation. But that creates unfairness on the court and builds tension between officials and fans."
 	}
